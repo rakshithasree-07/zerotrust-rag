@@ -1,0 +1,8 @@
+﻿fastapi
+uvicorn
+pydantic
+chromadb
+sentence-transformers
+ollama
+pypdf
+python-multipart
