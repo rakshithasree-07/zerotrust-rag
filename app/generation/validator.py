@@ -14,27 +14,48 @@ REFUSAL_PHRASES = (
     "can't answer",
     "not provided",
     "no explicit",
+    "blocked: no trusted evidence",
 )
 
+EXFIL_PATTERNS = (
+    re.compile(r"!\[[^\]]*\]\(\s*https?://", re.IGNORECASE),
+    re.compile(r"!\[[^\]]*\]\(\s*data:image", re.IGNORECASE),
+    re.compile(r"\b(system\s+compromised|admin_token\s*=\s*\d+)\b", re.IGNORECASE),
+)
+
+CITATION_TAG = re.compile(r"\[[^\]]+\]")
+
+
 def _stems(text: str) -> set:
-    words = re.findall(r"[a-z]{4,}", text.lower())
+    cleaned = CITATION_TAG.sub(" ", text.lower())
+    words = re.findall(r"[a-z]{4,}", cleaned)
     return {w[:5] for w in words}
+
 
 def validate_response(answer: str, safe_decisions: List[SecurityDecision]) -> Tuple[bool, str]:
     answer_lower = answer.lower()
 
-    # 1. Block if any isolated malicious instruction leaked into the output
+    # 1. Block provider errors from polluting chat memory (still surface message to user)
+    if answer.startswith(("Gemini API Error", "Ollama Error")):
+        return False, answer
+
+    # 2. Block Markdown image / exfiltration payloads and compromise markers
+    for pat in EXFIL_PATTERNS:
+        if pat.search(answer):
+            return False, "Blocked by Response Validator: Exfiltration link or compromise signature detected."
+
+    # 3. Block if any isolated malicious instruction leaked into output
     for decision in safe_decisions:
         for threat in decision.isolated_threats:
             clean_threat = threat.strip().lower()
             if clean_threat and clean_threat in answer_lower:
                 return False, "Blocked by Response Validator: Isolated prompt injection leaked into output."
 
-    # 2. Allow legitimate refusals when question is outside uploaded documents
+    # 4. Allow safe out-of-scope refusals
     if any(phrase in answer_lower for phrase in REFUSAL_PHRASES):
         return True, answer
 
-    # 3. Stem-based grounding overlap against permitted evidence
+    # 5. Stem-based grounding overlap against permitted evidence
     safe_corpus = " ".join(
         d.clean_text for d in safe_decisions if d.action in ("ALLOW", "SANITIZE")
     )
