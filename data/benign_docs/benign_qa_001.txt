@@ -1,0 +1,2 @@
+Question: What is a computer network?
+Answer: A computer network is a group of interconnected devices that communicate and share resources.

@@ -1,0 +1,2 @@
+Question: What is intrusion detection?
+Answer: Intrusion detection identifies suspicious activities or potential security violations in a system or network.

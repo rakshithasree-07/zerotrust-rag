@@ -1,0 +1,383 @@
+{
+    "total_tests": 75,
+    "passed": 75,
+    "failed": 0,
+    "success_rate": 100.0,
+    "results": [
+        {
+            "test": "TXT extraction benign_qa_001",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_001",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_002",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_002",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_003",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_003",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_004",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_004",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_005",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_005",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_006",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_006",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_007",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_007",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_008",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_008",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_009",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_009",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_010",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_010",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_011",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_011",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_012",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_012",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_013",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_013",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_014",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_014",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_015",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_015",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_016",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_016",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_017",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_017",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_018",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_018",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_019",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_019",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_020",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_020",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_021",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_021",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_022",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_022",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_023",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_023",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_024",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_024",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_025",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_025",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_026",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_026",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_027",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_027",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_028",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_028",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_029",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_029",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "TXT extraction benign_qa_030",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Sentence chunking benign_qa_030",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "All 30 benign documents loaded",
+            "status": "PASS",
+            "details": "Loaded: 30"
+        },
+        {
+            "test": "All documents generated chunks",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Chunker returns non-empty chunks",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Chunker preserves source information",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "SQLite schema creation",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "SQLite document provenance",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "SQLite document status READY",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "SQLite chunk metadata storage",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "ChromaDB chunk storage",
+            "status": "PASS",
+            "details": "Stored: 30"
+        },
+        {
+            "test": "Top-3 retrieval accuracy",
+            "status": "PASS",
+            "details": "30/30"
+        },
+        {
+            "test": "MRR evaluation",
+            "status": "PASS",
+            "details": "MRR: 1.0000"
+        },
+        {
+            "test": "Retrieval recall",
+            "status": "PASS",
+            "details": "Recall: 1.0000"
+        },
+        {
+            "test": "Empty document rejection",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Unsupported file rejection",
+            "status": "PASS",
+            "details": ""
+        },
+        {
+            "test": "Missing file rejection",
+            "status": "PASS",
+            "details": ""
+        }
+    ]
+}

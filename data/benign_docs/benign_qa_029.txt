@@ -1,0 +1,2 @@
+Question: What is a software vulnerability?
+Answer: A software vulnerability is a weakness that can potentially be exploited to compromise a system.

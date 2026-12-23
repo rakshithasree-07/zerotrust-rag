@@ -7,3 +7,5 @@ __pycache__/
 data/chroma_db/
 .env
 .DS_Store
+*.db-wal
+*.db-shm
