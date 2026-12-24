@@ -1,0 +1,2 @@
+Question: What is authorization?
+Answer: Authorization determines which resources an authenticated user is permitted to access.

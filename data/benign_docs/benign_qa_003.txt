@@ -1,0 +1,2 @@
+Question: What is DNS?
+Answer: DNS translates human-readable domain names into IP addresses.

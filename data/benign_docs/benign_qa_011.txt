@@ -1,0 +1,2 @@
+Question: What is a database?
+Answer: A database is an organized collection of information that can be stored, accessed and managed.

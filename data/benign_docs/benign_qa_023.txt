@@ -1,0 +1,2 @@
+Question: What is a vector database?
+Answer: A vector database stores and retrieves vector representations based on similarity.

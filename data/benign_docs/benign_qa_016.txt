@@ -1,0 +1,2 @@
+Question: What is REST API?
+Answer: A REST API is an interface that follows REST architectural principles for communication over HTTP.

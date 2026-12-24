@@ -1,0 +1,2 @@
+Question: What is Python?
+Answer: Python is a high-level programming language known for its readable syntax and broad application.

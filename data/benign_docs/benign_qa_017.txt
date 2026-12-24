@@ -1,0 +1,2 @@
+Question: What is machine learning?
+Answer: Machine learning enables computer systems to learn patterns from data and make predictions.
