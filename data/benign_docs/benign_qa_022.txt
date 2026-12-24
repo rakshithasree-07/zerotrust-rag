@@ -1,0 +1,2 @@
+Question: What is an embedding?
+Answer: An embedding is a numerical vector representation of data that captures semantic information.

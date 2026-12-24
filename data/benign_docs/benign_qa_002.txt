@@ -1,0 +1,2 @@
+Question: What is an IP address?
+Answer: An IP address is a numerical identifier assigned to a device on a network.

@@ -1,0 +1,2 @@
+Question: What is an API?
+Answer: An API defines how different software applications communicate and exchange information.

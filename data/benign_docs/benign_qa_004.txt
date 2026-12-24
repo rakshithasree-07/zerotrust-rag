@@ -1,0 +1,2 @@
+Question: What is HTTP?
+Answer: HTTP is an application-layer protocol used for communication between web clients and servers.

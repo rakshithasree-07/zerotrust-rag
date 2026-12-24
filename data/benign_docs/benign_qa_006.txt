@@ -1,0 +1,2 @@
+Question: What is a firewall?
+Answer: A firewall monitors and controls network traffic according to predefined security rules.

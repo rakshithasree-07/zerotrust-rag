@@ -1,0 +1,2 @@
+Question: What is encryption?
+Answer: Encryption converts readable information into an encoded format to prevent unauthorized access.

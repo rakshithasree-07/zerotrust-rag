@@ -1,0 +1,2 @@
+Question: What is SQL?
+Answer: SQL is a language used to manage and query relational databases.
