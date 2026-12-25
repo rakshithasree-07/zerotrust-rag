@@ -1,0 +1,2 @@
+Question: What is Retrieval-Augmented Generation?
+Answer: Retrieval-Augmented Generation retrieves relevant external information and provides it as context to a generative AI model.

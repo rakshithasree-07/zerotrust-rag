@@ -1,0 +1,2 @@
+Question: What is document chunking?
+Answer: Document chunking divides large documents into smaller sections for processing and retrieval.

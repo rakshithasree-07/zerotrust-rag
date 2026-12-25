@@ -1,0 +1,2 @@
+Question: What is multi-factor authentication?
+Answer: Multi-factor authentication requires two or more independent verification factors to access an account.

@@ -1,0 +1,2 @@
+Question: What is ChromaDB?
+Answer: ChromaDB is an open-source vector database used to store and retrieve embeddings.

@@ -1,0 +1,2 @@
+Question: What is natural language processing?
+Answer: Natural language processing enables computers to understand and process human language.

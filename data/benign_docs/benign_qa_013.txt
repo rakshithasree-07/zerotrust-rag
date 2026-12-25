@@ -1,0 +1,2 @@
+Question: What is SQLite?
+Answer: SQLite is a lightweight relational database engine that stores data in a local file.

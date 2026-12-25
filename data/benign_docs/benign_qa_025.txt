@@ -1,0 +1,2 @@
+Question: What is cosine similarity?
+Answer: Cosine similarity measures the similarity between two vectors based on the cosine of the angle between them.

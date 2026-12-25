@@ -1,0 +1,2 @@
+Question: What is artificial intelligence?
+Answer: Artificial intelligence refers to computer systems designed to perform tasks that typically require human intelligence.
